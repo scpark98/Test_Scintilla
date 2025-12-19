@@ -1,0 +1,5 @@
+https://www.scintilla.org/SciTEDownload.html
+
+Release 5.2.3
+Source Code
+zip format (3.8M) commonly used on Windows
